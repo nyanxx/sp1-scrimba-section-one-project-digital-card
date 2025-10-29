@@ -1,0 +1,20 @@
+{
+  "profile": {
+    "image": "https://randomuser.me/api/portraits/men/7.jpg",
+    "name": "Arjun Mehta",
+    "title": "UI/UX Designer",
+    "email": "arjun.mehta@example.com",
+    "phone": "+91-9876543210",
+    "location": "Pune, India",
+    "website": ""
+  },
+  "about": "Creative designer with 5+ years of experience crafting intuitive user interfaces and engaging digital experiences. Passionate about blending aesthetics with functionality.",
+  "interests": "I'm passionate about crafting user-centered designs through design thinking, expressive typography, and compelling photography. I love exploring new places and bringing digital ideas to life through front-end development.",
+  "social": {
+    "instagram": "https://instagram.com/in/example",
+    "github": "https://github.com/example",
+    "twitter": "https://twitter.com/example",
+    "facebook": "https://facebook.com/example"
+
+  }
+}

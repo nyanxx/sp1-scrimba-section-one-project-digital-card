@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #252525;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Montserrat, Helvetica, sans-serif;
+}
+
+/* main */
+.business-card {
+  margin: 40px;
+  width: 350px;
+  background-color: #1f1f1fef;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 32px rgba(0, 0, 0, 0.2);
+}
+
+.info-section {
+  text-align: center;
+}
+
+.info-section > img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+  overflow: hidden;
+}
+.info-section > span {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.7rem;
+}
+.info-section > span:first-of-type {
+  color: rgb(237, 124, 124);
+  font-size: 0.9rem;
+}
+
+.info-section > h1 {
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+.info-contact-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 25px 20px;
+}
+
+.info-contact-buttons > .button {
+  width: 130px;
+  height: 38px;
+  border-radius: 0.3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-contact-buttons > .button:first-of-type {
+  background-color: whitesmoke;
+  color: #000000;
+}
+.info-contact-buttons > .button:first-of-type:hover {
+  background-color: rgba(23, 246, 64, 0.637);
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+}
+
+.info-contact-buttons > .button:last-of-type {
+  background-color: rgb(85, 65, 235);
+}
+.info-contact-buttons > .button:last-of-type:hover {
+  background-color: rgb(66, 51, 183);
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+}
+
+.article-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0 25px;
+}
+
+.article-card > h3 {
+  margin-bottom: 0;
+}
+.article-card > p {
+  margin-top: 0;
+  font-size: 0.9rem;
+}
+
+footer {
+  padding: 0;
+  margin-top: 30px;
+  background-color: #131313;
+  display: flex;
+  padding: 10px;
+  justify-content: space-evenly;
+}
+
+footer img {
+  width: 40px;
+  border-radius: 10px;
+  transition: 0.1s ease-in-out;
+}
+
+footer img:hover {
+  background-color: rgba(255, 255, 255, 0.269);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.269);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
